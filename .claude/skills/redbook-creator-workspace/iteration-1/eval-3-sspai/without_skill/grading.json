@@ -1,0 +1,21 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": true, "evidence": "5 numbered titles present with angle labels"},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All titles in Chinese"},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": true, "evidence": "5 distinct angles: curiosity, listicle, pain, identity, hot take"},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook, 5 emoji sections, CTA present"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses 💡⚡✅🔑👉 pattern"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": true, "evidence": "8 tags present"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": true, "evidence": "Body approximately 400 characters"},
+    {"text": "Output includes publishing/posting suggestions", "passed": true, "evidence": "Full '发布建议' section present"}
+  ],
+  "summary": {"passed": 8, "failed": 0, "total": 8, "pass_rate": 1.0},
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "The without_skill agent produced output in nearly identical format to with_skill (same angle labels, same emoji pattern). This may indicate the assertions are not discriminating enough, or the task description itself leaked format expectations. Consider adding assertions about content accuracy (does the post match the actual article?) since this agent could not fetch the article."
+      }
+    ],
+    "overall": "Eval-3 without_skill generated plausible-looking output but could NOT actually read the sspai article (tools were unavailable). The output is fabricated content. An assertion checking factual accuracy against the source article would catch this."
+  }
+}

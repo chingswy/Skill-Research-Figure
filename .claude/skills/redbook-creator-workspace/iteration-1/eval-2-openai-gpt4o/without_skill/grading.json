@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": true, "evidence": "5 numbered titles present"},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All titles are Chinese with English product names"},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": true, "evidence": "Different hooks: shock, capability, upgrade, specs, metaphor"},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook: '姐妹们/兄弟们！' Core: structured sections. CTA: '评论区聊聊你的体验吧'"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses 📌🌟💪🤔📝💭 and various emojis throughout"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": false, "evidence": "14 tags found - far exceeds 5-8 range"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": false, "evidence": "Body is approximately 1000+ characters including comparison table, usage guide, etc. Far too long."},
+    {"text": "Output includes publishing/posting suggestions", "passed": false, "evidence": "No publishing suggestions section"},
+    {"text": "English technical terms like GPT-4o, multimodal are kept in English while the rest is Chinese", "passed": true, "evidence": "GPT-4o, ChatGPT, API, Plus kept in English"}
+  ],
+  "summary": {"passed": 6, "failed": 3, "total": 9, "pass_rate": 0.667}
+}

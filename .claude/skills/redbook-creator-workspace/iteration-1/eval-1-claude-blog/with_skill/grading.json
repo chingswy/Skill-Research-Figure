@@ -1,0 +1,13 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": true, "evidence": "Lines 3-7 show 5 numbered titles with different angles"},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All titles are in Chinese: '看完Anthropic内部的工具设计哲学，我悟了', 'AI Agent工具设计的3个关键教训', etc."},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": true, "evidence": "Each title has a labeled angle: curiosity gap, listicle, pain point, identity, hot take - all genuinely distinct approaches"},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook: '你有没有想过...' Core: 5 emoji-separated points. CTA: '评论区聊聊～觉得有启发就收藏吧'"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses 💡⚡✅🔑👉 as section separators for 5 key points"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": true, "evidence": "8 tags: #AI #Claude #AIAgent #科技 #AI工具设计 #技术趋势 #Anthropic #产品设计"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": true, "evidence": "Body is approximately 400 Chinese characters, well within range"},
+    {"text": "Output includes publishing/posting suggestions", "passed": true, "evidence": "Dedicated '发布建议' section recommending title 3, posting time 8-10pm, category '科技数码', and cover image style"}
+  ],
+  "summary": {"passed": 8, "failed": 0, "total": 8, "pass_rate": 1.0}
+}

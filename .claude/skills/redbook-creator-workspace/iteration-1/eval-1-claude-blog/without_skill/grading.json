@@ -1,0 +1,13 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": false, "evidence": "Only 3 titles provided (标题1, 标题2, 标题3). Missing the required 5."},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All 3 titles are in Chinese"},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": false, "evidence": "Only 3 titles exist. Cannot satisfy 5 diverse angles."},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook: '姐妹们/兄弟们...' Core: 3 lessons with sub-sections. CTA: '收藏🌟起来慢慢消化'"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses 📌🔑✨🌟 and numbered emojis 1️⃣2️⃣3️⃣ extensively"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": false, "evidence": "12 tags found - exceeds the 5-8 range: #AI #Claude #Anthropic #Agent开发 #AI工具设计 #产品设计 #技术干货 #人工智能 #ClaudeCode #大模型应用 #AgentAI #科技前沿"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": false, "evidence": "Body is approximately 800+ Chinese characters, well above the 600 limit. Includes verbose sub-sections and quotes."},
+    {"text": "Output includes publishing/posting suggestions", "passed": false, "evidence": "No dedicated publishing suggestions section. Has a '适合谁看' section but no posting time/strategy advice."}
+  ],
+  "summary": {"passed": 3, "failed": 5, "total": 8, "pass_rate": 0.375}
+}

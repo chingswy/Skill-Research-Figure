@@ -1,0 +1,13 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": true, "evidence": "Lines 3-7 show 5 numbered titles"},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All Chinese: '用了五年Mac才发现...', '15个让Mac好用十倍...'"},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": true, "evidence": "5 distinct angles labeled: curiosity, listicle, pain, identity, hot take"},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook: '你是不是买了Mac之后...' Core: 5 emoji sections. CTA: '评论区交流！'"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses 💡⚡✅🔑👉 as section separators"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": true, "evidence": "8 tags: #Mac #macOS #苹果 #效率工具 #Mac技巧 #数码好物 #少数派 #电脑设置"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": true, "evidence": "Body approximately 450 Chinese characters"},
+    {"text": "Output includes publishing/posting suggestions", "passed": true, "evidence": "Dedicated '发布建议' section with title recommendation, posting time, category, and cover image advice"}
+  ],
+  "summary": {"passed": 8, "failed": 0, "total": 8, "pass_rate": 1.0}
+}

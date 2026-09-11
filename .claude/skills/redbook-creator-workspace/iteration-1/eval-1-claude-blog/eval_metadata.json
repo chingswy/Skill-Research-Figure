@@ -1,0 +1,15 @@
+{
+  "eval_id": 1,
+  "eval_name": "eval-1-claude-blog",
+  "prompt": "帮我把这篇文章转成小红书文案：https://claude.com/blog/seeing-like-an-agent",
+  "assertions": [
+    {"id": "titles_count", "text": "Output contains exactly 5 candidate titles", "type": "programmatic"},
+    {"id": "titles_chinese", "text": "All 5 titles are primarily in Chinese", "type": "llm_judge"},
+    {"id": "titles_diverse", "text": "The 5 titles use clearly different angles/hooks (not just rephrasing the same idea)", "type": "llm_judge"},
+    {"id": "body_structure", "text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "type": "llm_judge"},
+    {"id": "emoji_formatting", "text": "Body uses emoji bullets or separators (小红书 style formatting)", "type": "programmatic"},
+    {"id": "tags_present", "text": "Output includes 5-8 hashtag-style tags at the end", "type": "programmatic"},
+    {"id": "body_length", "text": "Body text (excluding titles and tags) is between 200-600 Chinese characters", "type": "programmatic"},
+    {"id": "publishing_tips", "text": "Output includes publishing/posting suggestions or tips", "type": "llm_judge"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "redbook-creator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我把这篇文章转成小红书文案：https://claude.com/blog/seeing-like-an-agent",
+      "expected_output": "5个中文标题方案 + 小红书风格正文 + 标签 + 发布建议",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我想发一条小红书介绍这个：https://openai.com/index/introducing-gpt-4o/",
+      "expected_output": "5个中文标题方案 + 小红书风格正文，技术内容用中英混合表达",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把这篇少数派的文章做成小红书笔记 https://sspai.com/post/86411",
+      "expected_output": "5个中文标题方案 + 小红书风格正文，纯中文表达",
+      "files": []
+    }
+  ]
+}

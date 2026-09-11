@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {"text": "Output contains exactly 5 candidate titles", "passed": true, "evidence": "Lines 3-7 show 5 numbered titles"},
+    {"text": "All 5 titles are primarily in Chinese", "passed": true, "evidence": "All 5 titles are Chinese: '看完GPT-4o发布...', 'GPT-4o的5大逆天能力...', etc."},
+    {"text": "The 5 titles use clearly different angles/hooks", "passed": true, "evidence": "Curiosity gap, listicle, pain point, identity, hot take - all distinct"},
+    {"text": "Body has clear sections: hook, core content with sub-points, and a closing/CTA", "passed": true, "evidence": "Hook: 'OpenAI发布了GPT-4o...' Core: 5 emoji-separated points. CTA: '评论区聊聊👇'"},
+    {"text": "Body uses emoji bullets or separators", "passed": true, "evidence": "Uses ⚡✅🔑💡👉 as section separators"},
+    {"text": "Output includes 5-8 hashtag-style tags at the end", "passed": true, "evidence": "8 tags: #AI #GPT4o #OpenAI #人工智能 #科技前沿 #AI应用 #ChatGPT #效率工具"},
+    {"text": "Body text is between 200-600 Chinese characters", "passed": true, "evidence": "Body approximately 400 Chinese characters"},
+    {"text": "Output includes publishing/posting suggestions", "passed": true, "evidence": "Dedicated '发布建议' section with title recommendation, posting time, category, and cover image advice"},
+    {"text": "English technical terms like GPT-4o, multimodal are kept in English while the rest is Chinese", "passed": true, "evidence": "GPT-4o, OpenAI, ChatGPT, Plus, API, GPT-4 Turbo all kept in English naturally"}
+  ],
+  "summary": {"passed": 9, "failed": 0, "total": 9, "pass_rate": 1.0}
+}
